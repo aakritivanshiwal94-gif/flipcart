@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100vw;
+    height: 10vh;
+    background-color: antiquewhite;
+    display: flex;
+    gap: 10px;
+}
+.search input{
+    width: 350px;
+    height: 30px;
+}
+.login{
+    width: 150px;
+    height: 30px;
+}
+.cart{
+    width: 150px;
+    height: 30px;
+}
+.Becomesaller{
+    width: 150px;
+    height: 30px;
+}
+.om{
+    width: 100vw;
+    height: 20vh;
+    background-color: antiquewhite;
+    margin: 5px;
+    display: flex;
+    gap: 56px;
+}
+.om span{
+    font-size: 15px;
+}
+.grocery{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.mobile{
+    display: flex;
+    flex-direction:column;
+    width: 86px;
+}
+.fashion{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.electronics{
+    display: flex;
+    flex-direction: column;
+    width: 86;
+}
+.funiture{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.appliance{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.flitebook{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.beautytoysmore{
+    display: flex;
+    flex-direction: column;
+    width: 86px;
+}
+.krishna{
+    width: 2000px;
+    height: 150px;
+    background-color: blueviolet;
+    display: flex;
+    margin: 5px;
+}
+.radha{
+    width: 100px;
+    height: 40px;
+    display: flex;
+    gap: 50px;
+    }
+.earbuds{
+    flex-direction: column;
+    width: 86px;
+    display: flex;
+}
+.bestspeaker{
+    width: 86px;
+    display: flex;
+    flex-direction: column;
+
+}
+.mohan{
+    width: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.mohan h1{
+    font-size:20px
+}
